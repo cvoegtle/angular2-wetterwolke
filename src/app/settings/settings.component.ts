@@ -1,4 +1,4 @@
-import { Component, OnInit } from "@angular/core";
+import { Component, OnInit, ChangeDetectionStrategy } from "@angular/core";
 import { Location } from "../services/location";
 import { ConfigurationService } from "../services/configuration.service";
 import { Configuration } from "../services/configuration";
@@ -8,6 +8,7 @@ import { LocalStorageService } from "../services/localstorage.service";
   standalone: false,
   selector: 'app-settings',
   templateUrl: './settings.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./settings.component.css']
 })
 export class SettingsComponent implements OnInit {

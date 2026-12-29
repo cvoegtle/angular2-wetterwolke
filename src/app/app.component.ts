@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { NavigationEnd, Router } from '@angular/router';
 import { filter } from 'rxjs/operators';
 import { WeatherDataService } from "./services/weather-data.service";
@@ -8,6 +8,7 @@ import { ConfigurationService } from "./services/configuration.service";
   standalone: false,
   selector: 'app-root',
   templateUrl: 'app.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['app.component.css']
 })
 export class AppComponent implements OnInit {

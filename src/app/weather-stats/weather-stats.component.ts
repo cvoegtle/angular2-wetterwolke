@@ -1,4 +1,4 @@
-import { Component, Input, OnInit } from '@angular/core';
+import { Component, Input, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { WeatherDataService } from "../services/weather-data.service";
 import { WeatherStatLine } from "../services/weather-stat-line";
 import { WeatherStats } from "../services/weather-stats";
@@ -7,6 +7,7 @@ import { WeatherStats } from "../services/weather-stats";
   standalone: false,
   selector: 'app-weather-stats',
   templateUrl: './weather-stats.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./weather-stats.css']
 })
 export class WeatherStatsComponent implements OnInit {

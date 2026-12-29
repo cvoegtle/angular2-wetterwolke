@@ -1,10 +1,11 @@
-import { Component, Input, OnInit } from "@angular/core";
+import { Component, Input, OnInit, ChangeDetectionStrategy } from "@angular/core";
 import { WeatherStatLine } from "../services/weather-stat-line";
 
 @Component({
   standalone: false,
   selector: 'app-weather-stat-line',
   templateUrl: './weather-stat-line.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./weather-stats.css']
 })
 export class WeatherStatLineComponent implements OnInit {

@@ -1,4 +1,4 @@
-import { Component, OnInit } from "@angular/core";
+import { Component, OnInit, ChangeDetectionStrategy } from "@angular/core";
 import { Diagram } from "../services/diagram";
 import { ConfigurationService } from "../services/configuration.service";
 import { ActivatedRoute } from "@angular/router";
@@ -8,6 +8,7 @@ import { Configuration } from "../services/configuration";
   standalone: false,
   selector: 'app-app-diagram',
   templateUrl: './app-diagram.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./app-diagram.component.css']
 })
 export class AppDiagramComponent implements OnInit {

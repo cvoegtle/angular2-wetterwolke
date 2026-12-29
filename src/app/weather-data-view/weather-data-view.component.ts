@@ -1,4 +1,4 @@
-import { Component, Input, OnInit } from "@angular/core";
+import { Component, Input, OnInit, ChangeDetectionStrategy } from "@angular/core";
 import { WeatherData } from "../services/weather-data";
 import { Router } from "@angular/router";
 import { LocalStorageService } from "../services/localstorage.service";
@@ -7,6 +7,7 @@ import { LocalStorageService } from "../services/localstorage.service";
   standalone: false,
   selector: 'app-weather-data-view',
   templateUrl: 'weather-data-view.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['weather-data-view.component.css']
 })
 export class WeatherDataViewComponent implements OnInit {

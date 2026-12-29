@@ -1,4 +1,4 @@
-import { Component, Input, OnChanges, OnInit, SimpleChanges } from '@angular/core';
+import { Component, Input, OnChanges, OnInit, SimpleChanges, ChangeDetectionStrategy } from '@angular/core';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { Diagram } from "../services/diagram";
 
@@ -6,6 +6,7 @@ import { Diagram } from "../services/diagram";
   standalone: false,
   selector: 'app-diagram-viewer',
   templateUrl: './diagram-viewer.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./diagram-viewer.component.css']
 })
 export class DiagramViewerComponent implements OnInit, OnChanges {

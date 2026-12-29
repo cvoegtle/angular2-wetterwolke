@@ -1,4 +1,4 @@
-import { Component, OnInit, EventEmitter, Output } from '@angular/core';
+import { Component, OnInit, EventEmitter, Output, ChangeDetectionStrategy } from '@angular/core';
 import { WeatherDataService } from "../services/weather-data.service";
 import { WeatherData } from "../services/weather-data";
 import { Observable, interval } from "rxjs";
@@ -9,6 +9,7 @@ import { Location } from "../services/location";
   standalone: false,
   selector: 'app-weather',
   templateUrl: './weather.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./weather.component.css']
 })
 export class WeatherComponent implements OnInit {

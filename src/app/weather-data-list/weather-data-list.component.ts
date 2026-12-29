@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { WeatherData } from "../services/weather-data";
 import { Location } from "../services/location";
 
@@ -6,6 +6,7 @@ import { Location } from "../services/location";
   standalone: false,
   selector: 'app-weather-data-list',
   templateUrl: 'weather-data-list.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['weather-data-list.component.css']
 })
 export class WeatherDataListComponent {
