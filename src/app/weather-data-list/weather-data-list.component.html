@@ -1,4 +1,6 @@
-  <div  class="weather-data-list">
-    <app-weather-data-view *ngFor="let weatherData of weatherDataList" [weatherData]="weatherData">
+<div  class="weather-data-list">
+  @for (weatherData of weatherDataList; track weatherData) {
+    <app-weather-data-view [weatherData]="weatherData">
     </app-weather-data-view>
-  </div>
+  }
+</div>

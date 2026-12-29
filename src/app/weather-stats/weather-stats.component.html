@@ -7,5 +7,7 @@
     <div class="column_wide caption">{{kwhCaption}}</div>
     <div class="column_wide caption">{{radiationCaption}}</div>
   </div>
-  <app-weather-stat-line *ngFor="let stat of stats" [stat]="stat"></app-weather-stat-line>
+  @for (stat of stats; track stat) {
+    <app-weather-stat-line [stat]="stat"></app-weather-stat-line>
+  }
 </mat-card>

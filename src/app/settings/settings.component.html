@@ -2,7 +2,9 @@
   <mat-card>
     <mat-card-title>Stationen einblenden</mat-card-title>
     <mat-list>
-      <app-location-view *ngFor="let location of locations" [location]="location" (changed)="onLocationChanged($event)"></app-location-view>
+      @for (location of locations; track location) {
+        <app-location-view [location]="location" (changed)="onLocationChanged($event)"></app-location-view>
+      }
     </mat-list>
   </mat-card>
   <mat-card class="app-card">

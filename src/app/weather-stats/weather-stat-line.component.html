@@ -1,8 +1,20 @@
-<div class="row" *ngIf="stat.range !== 'lastHour'">
+@if (stat.range !== 'lastHour') {
+  <div class="row">
     <div class="column_narrow caption">{{translate(stat.range)}}</div>
-    <div class="column_narrow">&nbsp;<span *ngIf="stat.rain">{{stat.rain | num}} l</span></div>
-    <div class="column">&nbsp;<span *ngIf="stat.minTemperature">{{stat.minTemperature | num}} °C</span></div>
-    <div class="column">&nbsp;<span *ngIf="stat.minTemperature">{{stat.maxTemperature | num}} °C</span></div>
-    <div class="column_wide" *ngIf="stat.kwh">{{stat.kwh | num}} kwh</div>
-    <div class="column_wide" *ngIf="stat.solarRadiationMax">{{stat.solarRadiationMax | num:0}} W</div>
-</div>
+    <div class="column_narrow">&nbsp;@if (stat.rain) {
+      <span>{{stat.rain | num}} l</span>
+    }</div>
+    <div class="column">&nbsp;@if (stat.minTemperature) {
+      <span>{{stat.minTemperature | num}} °C</span>
+    }</div>
+    <div class="column">&nbsp;@if (stat.minTemperature) {
+      <span>{{stat.maxTemperature | num}} °C</span>
+    }</div>
+    @if (stat.kwh) {
+      <div class="column_wide">{{stat.kwh | num}} kwh</div>
+    }
+    @if (stat.solarRadiationMax) {
+      <div class="column_wide">{{stat.solarRadiationMax | num:0}} W</div>
+    }
+  </div>
+}
