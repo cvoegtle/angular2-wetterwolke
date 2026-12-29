@@ -13,16 +13,20 @@ export class DiagramViewerComponent implements OnInit, OnChanges {
   @Input() diagrams: Diagram[];
   @Input() image: number;
   public index: number;
-  private time:Date = new Date();
+  private urlCache: Map<string, SafeResourceUrl> = new Map();
 
   constructor(private sanitizer: DomSanitizer) { }
 
   ngOnInit() {
   }
 
-  makeUnique(url:string):SafeResourceUrl {
-    const uniqueUrl = url+"&unique=" + this.time.getTime();
-    return this.sanitizer.bypassSecurityTrustResourceUrl(uniqueUrl);
+  sanitizeUrl(url: string): SafeResourceUrl {
+    let cached = this.urlCache.get(url);
+    if (!cached) {
+      cached = this.sanitizer.bypassSecurityTrustResourceUrl(url);
+      this.urlCache.set(url, cached);
+    }
+    return cached;
   }
 
   ngOnChanges(changes: SimpleChanges) {

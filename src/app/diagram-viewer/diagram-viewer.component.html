@@ -5,7 +5,7 @@
         <mat-tab label="{{diagram.description}}">
           <div class="diagram_image">
             <iframe class="diagram_frame"
-              [src]="makeUnique(diagram.url)"
+              [src]="sanitizeUrl(diagram.url)"
               [width]="diagram.width || 600"
               [height]="diagram.height || 371"
             title="{{diagram.description}}"></iframe>
