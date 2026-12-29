@@ -2,6 +2,7 @@ import { Component, Input, OnInit } from "@angular/core";
 import { WeatherStatLine } from "../services/weather-stat-line";
 
 @Component({
+  standalone: false,
   selector: 'app-weather-stat-line',
   templateUrl: './weather-stat-line.component.html',
   styleUrls: ['./weather-stats.css']

@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { WeatherDataService } from "./services/weather-data.service";
 
 @Component({
+  standalone: false,
   selector: 'app-root',
   templateUrl: 'app.component.html',
   styleUrls: ['app.component.css']

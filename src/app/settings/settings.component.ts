@@ -5,6 +5,7 @@ import { Configuration } from "../services/configuration";
 import { LocalStorageService } from "../services/localstorage.service";
 
 @Component({
+  standalone: false,
   selector: 'app-settings',
   templateUrl: './settings.component.html',
   styleUrls: ['./settings.component.css']

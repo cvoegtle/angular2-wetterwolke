@@ -1,5 +1,28 @@
 .about-list {
-    border: 1px solid rgba(0,0,0,0.12);
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 4px;
     margin: 10px;
-    flex: 1 1 auto;
+}
+
+.about-item {
+    padding: 12px 16px;
+}
+
+.about-item + .about-item {
+    border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.about-item h3 {
+    margin: 0 0 4px;
+}
+
+.about-item p,
+.about-item a {
+    display: block;
+    margin: 0 0 4px;
+}
+
+.about-item p:last-child,
+.about-item a:last-child {
+    margin-bottom: 0;
 }

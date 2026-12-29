@@ -14,7 +14,7 @@ export class ConfigurationService {
 
   fetchConfiguration(): Observable<Configuration> {
     if (this.configuration == null) {
-      this.configuration = this.http.get<Configuration>("./configuration.json").pipe(catchError(this.handleError));
+      this.configuration = this.http.get<Configuration>("./configuration2.json").pipe(catchError(this.handleError));
     }
     return this.configuration;
   }

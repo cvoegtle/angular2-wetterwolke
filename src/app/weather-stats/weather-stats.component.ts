@@ -4,6 +4,7 @@ import { WeatherStatLine } from "../services/weather-stat-line";
 import { WeatherStats } from "../services/weather-stats";
 
 @Component({
+  standalone: false,
   selector: 'app-weather-stats',
   templateUrl: './weather-stats.component.html',
   styleUrls: ['./weather-stats.css']

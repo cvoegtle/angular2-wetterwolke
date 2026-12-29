@@ -6,6 +6,7 @@ import { ConfigurationService } from "../services/configuration.service";
 import { Location } from "../services/location";
 
 @Component({
+  standalone: false,
   selector: 'app-weather',
   templateUrl: './weather.component.html',
   styleUrls: ['./weather.component.css']

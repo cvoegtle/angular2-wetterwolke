@@ -1,0 +1,486 @@
+{
+  "diagrams": [
+    {
+      "description": "PB-BN-FR",
+      "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=291472484&format=interactive",
+      "width": 1114,
+      "height": 371
+    },
+    {
+      "description": "OWL",
+      "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=738029596&format=interactive",
+      "width": 1107,
+      "height": 371
+    },
+    {
+      "description": "Familienwetter",
+      "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1089204796&format=interactive",
+      "width": 1111,
+      "height": 371
+    },
+    {
+      "description": "Durchschnitt",
+      "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1780492499&format=interactive",
+      "width": 1214,
+      "height": 371
+    },
+    {
+      "description": "Sommer 2026",
+      "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1930952138&format=interactive",
+      "width": 835,
+      "height": 457
+    },
+    {
+      "description": "Sommer 2025",
+      "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1457711726&format=interactive",
+      "width": 828,
+      "height": 474
+    },
+    {
+      "description": "Winter 2026/27",
+      "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1263621912&format=interactive",
+      "width": 849,
+      "height": 457
+    },
+    {
+      "description": "Winter 2025/26",
+      "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=9566125&format=interactive",
+      "width": 844,
+      "height": 457
+    },
+    {
+      "description": "Winter 2023/24",
+      "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1676388768&format=interactive",
+      "width": 828,
+      "height": 467
+    },
+    {
+      "description": "Regen",
+      "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=477091892&format=interactive",
+      "width": 723,
+      "height": 373
+    }
+  ],
+  "locations": [
+    {
+      "location": "tegelweg8",
+      "city": "Paderborn",
+      "cityShortcut": "PB",
+      "weatherForecast": "http://wetterstationen.meteomedia.de/?station=104300&wahl=vorhersage",
+      "windRelevant": false,
+      "diagrams": [
+        {
+          "description": "2 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=426012227&format=interactive",
+          "width": 600,
+          "height": 371
+        },
+        {
+          "description": "Sonneneinstrahlung",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=443476029&format=interactive",
+          "width": 1094,
+          "height": 371
+        },
+        {
+          "description": "Luftdruck",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=445461471&format=interactive",
+          "width": 1094,
+          "height": 371
+        },
+        {
+          "description": "30 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=183626445&format=interactive",
+          "width": 1084,
+          "height": 371
+        },
+        {
+          "description": "Jahresverlauf",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=747368525&format=interactive",
+          "width": 1096,
+          "height": 371
+        },
+        {
+          "description": "Der gleiche Tage vor einem Jahr",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=2118924146&format=interactive",
+          "width": 600,
+          "height": 371
+        }
+      ]
+    },
+    {
+      "location": "bali",
+      "city": "Bad Lippspringe",
+      "cityShortcut": "BaLi",
+      "weatherForecast": "http://wetterstationen.meteomedia.de/?station=104300&wahl=vorhersage",
+      "windRelevant": true,
+      "diagrams": [
+        {
+          "description": "7 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=376041681&format=interactive",
+          "width": 1096,
+          "height": 371
+        },
+        {
+          "description": "Luftfeuchtigkeit",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1408859930&format=interactive",
+          "width": 1093,
+          "height": 371
+        },
+        {
+          "description": "Stromproduktion",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=289215059&format=interactive",
+          "width": 1101,
+          "height": 386
+        },
+        {
+          "description": "Tagesproduktion",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1436294735&format=interactive",
+          "width": 1096,
+          "height": 390
+        },
+        {
+          "description": "Monatsproduktion",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1374758201&format=interactive",
+          "width": 1095,
+          "height": 390
+        },
+        {
+          "description": "Wind",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1959064763&format=interactive",
+          "width": 1098,
+          "height": 371
+        },
+        {
+          "description": "30 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1067873495&format=interactive",
+          "width": 1094,
+          "height": 371
+        },
+        {
+          "description": "Vergleich mit Paderborn",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1754363161&format=interactive",
+          "width": 600,
+          "height": 371
+        },
+        {
+          "description": "Vor einem Jahr",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=583402693&format=interactive",
+          "width": 600,
+          "height": 371
+        }
+      ]
+    },
+    {
+      "location": "leoxity",
+      "city": "Leopoldshöhe",
+      "cityShortcut": "Leo",
+      "weatherForecast": "http://wetterstationen.meteomedia.de/?station=103250&wahl=vorhersage",
+      "windRelevant": true,
+      "diagrams": [
+        {
+          "description": "7 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1205500547&format=interactive",
+          "width": 1098,
+          "height": 371
+        },
+        {
+          "description": "Wind",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=75598496&format=interactive",
+          "width": 1098,
+          "height": 371
+        },
+        {
+          "description": "Luftdruck",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1474051069&format=interactive",
+          "width": 1094,
+          "height": 371
+        },
+        {
+          "description": "30 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1610295076&format=interactive",
+          "width": 1078,
+          "height": 371
+        },
+        {
+          "description": "Vor einem Jahr",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=322622774&format=interactive",
+          "width": 600,
+          "height": 371
+        },
+        {
+          "description": "Stromproduktion",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=26392282&format=interactive",
+          "width": 1094,
+          "height": 371
+        },
+        {
+          "description": "Tagesproduktion",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1485103805&format=interactive",
+          "width": 1087,
+          "height": 371
+        },
+        {
+          "description": "Monatsproduktion",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1189452944&format=interactive",
+          "width": 1089,
+          "height": 371
+        }
+      ]
+    },
+    {
+      "location": "forstweg17",
+      "city": "Bonn",
+      "cityShortcut": "BN",
+      "weatherForecast": "http://wetterstationen.meteomedia.de/?station=105170&wahl=vorhersage ",
+      "windRelevant": true,
+      "diagrams": [
+        {
+          "description": "2 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=529970705&format=interactive",
+          "width": 600,
+          "height": 371
+        },
+        {
+          "description": "Wind",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=914845123&format=interactive",
+          "width": 1099,
+          "height": 371
+        },
+        {
+          "description": "30 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1771661938&format=interactive",
+          "width": 1090,
+          "height": 371
+        },
+        {
+          "description": "Jahresverlauf",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=2014590801&format=interactive",
+          "width": 1095,
+          "height": 371
+        },
+        {
+          "description": "Vor einem Jahr",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1706278998&format=interactive",
+          "width": 600,
+          "height": 371
+        }
+      ]
+    },
+    {
+      "location": "elb",
+      "city": "Magdeburg",
+      "cityShortcut": "MD",
+      "weatherForecast": "http://wetterstationen.meteomedia.de/?station=103610&wahl=vorhersage",
+      "windRelevant": false,
+      "diagrams": [
+        {
+          "description": "7 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=2090578754&format=interactive",
+          "width": 1093,
+          "height": 371
+        },
+        {
+          "description": "Wind",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1951689780&format=interactive",
+          "width": 1094,
+          "height": 371
+        },
+        {
+          "description": "Luftfeuchtigkeit",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=808641441&format=interactive",
+          "width": 1097,
+          "height": 371
+        },
+        {
+          "description": "MD-PB-FR",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=439313787&format=interactive",
+          "width": 1103,
+          "height": 371
+        },
+        {
+          "description": "30 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=446471860&format=interactive",
+          "width": 1075,
+          "height": 371
+        }
+      ]
+    },
+    {
+      "location": "herzo",
+      "city": "Herzogenaurach",
+      "cityShortcut": "HZA",
+      "weatherForecast": "http://wetterstationen.meteomedia.de/?station=194919&wahl=vorhersage",
+      "windRelevant": true,
+      "diagrams": [
+        {
+          "description": "7 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1655654633&format=interactive",
+          "width": 1103,
+          "height": 371
+        },
+        {
+          "description": "Wind",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1843697553&format=interactive",
+          "width": 1106,
+          "height": 371
+        },
+        {
+          "description": "30 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=951457656&format=interactive",
+          "width": 1077,
+          "height": 371
+        },
+        {
+          "description": "Vor einem Jahr",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=2068675477&format=interactive",
+          "width": 600,
+          "height": 371
+        }
+      ]
+    },
+    {
+      "location": "ochsengasse",
+      "city": "Freiburg",
+      "cityShortcut": "FR",
+      "weatherForecast": "http://wetterstationen.meteomedia.de/?station=108030&wahl=vorhersage",
+      "windRelevant": true,
+      "diagrams": [
+        {
+          "description": "2 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=145042526&format=interactive",
+          "width": 600,
+          "height": 371
+        },
+        {
+          "description": "Wind",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1045869484&format=interactive",
+          "width": 1094,
+          "height": 371
+        },
+        {
+          "description": "Sonne",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1389975220&format=interactive",
+          "width": 1089,
+          "height": 371
+        },
+        {
+          "description": "Luftdruck",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=669585192&format=interactive",
+          "width": 1098,
+          "height": 371
+        },
+        {
+          "description": "30 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1650739963&format=interactive",
+          "width": 1092,
+          "height": 371
+        },
+        {
+          "description": "Jahresverlauf",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1963429675&format=interactive",
+          "width": 1099,
+          "height": 371
+        },
+        {
+          "description": "Tageshöchsttemperaturen",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=443191652&format=interactive",
+          "width": 932,
+          "height": 371
+        },
+        {
+          "description": "Vor einem Jahr",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1557105940&format=interactive",
+          "width": 600,
+          "height": 371
+        }
+      ]
+    },
+    {
+      "location": "instant",
+      "city": "Freiburg Littenweiler",
+      "cityShortcut": "LI",
+      "weatherForecast": "https://wetterstationen.meteomedia.de/?station=108040&wahl=vorhersage",
+      "windRelevant": false,
+      "diagrams": [
+        {
+          "description": "7 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1380559031&format=interactive",
+          "width": 1094,
+          "height": 371
+        },
+        {
+          "description": "Wind",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1116320937&format=interactive",
+          "width": 1094,
+          "height": 371
+        },
+        {
+          "description": "30 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1042389001&format=interactive",
+          "width": 1175,
+          "height": 415
+        },
+        {
+          "description": "Vergleich mit Zähringen",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1683337276&format=interactive",
+          "width": 1094,
+          "height": 371
+        }
+      ]
+    },
+    {
+      "location": "ostsee",
+      "city": "Großenbrode",
+      "cityShortcut": "GB",
+      "weatherForecast": "https://wetterstationen.meteomedia.de/?station=090580&wahl=vorhersage",
+      "windRelevant": true,
+      "diagrams": [
+        {
+          "description": "7 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=261843084&format=interactive",
+          "width": 1089,
+          "height": 398
+        },
+        {
+          "description": "Regen",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=13034604&format=interactive",
+          "width": 1094,
+          "height": 386
+        },
+        {
+          "description": "Wind",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1669173523&format=interactive",
+          "width": 1094,
+          "height": 386
+        },
+        {
+          "description": "Sonneneinstrahlung",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=888246956&format=interactive",
+          "width": 1089,
+          "height": 382
+        }
+      ]
+    },
+    {
+      "location": "shenzhen",
+      "city": "Shenzen",
+      "cityShortcut": "SZ",
+      "weatherForecast": "http://www.wetter.com/china/shenzhen/CN0GD0012.html",
+      "windRelevant": false,
+      "diagrams": [
+        {
+          "description": "7 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1eWZ9CoA004HtqDuZWaoeUrhytwkmzCZ9pRlxxw_2gO8/pubchart?oid=1981128132&format=interactive",
+          "width": 1089,
+          "height": 371
+        },
+        {
+          "description": "30 Tage",
+          "url": "https://docs.google.com/spreadsheets/d/1ahkm9SDTqjYcsLgKIH5yjmqlAh6dKxgfIrZA5Dt9L3o/pubchart?oid=1526059248&format=interactive",
+          "width": 1078,
+          "height": 371
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,7 @@ import { Component, OnInit, EventEmitter, Input, Output } from '@angular/core';
 import { Location } from "../services/location";
 
 @Component({
+  standalone: false,
   selector: 'app-location-view',
   templateUrl: './location-view.component.html',
   styleUrls: ['./location-view.component.css']

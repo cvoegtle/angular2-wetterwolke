@@ -5,6 +5,10 @@
 
 .diagram_image {
     min-height: 371px;
-    overflow-y: auto;
+    overflow: auto;
+}
+
+.diagram_frame {
+    border: 0;
 }
 

@@ -1,7 +1,9 @@
 import { Component, Input, OnChanges, OnInit, SimpleChanges } from '@angular/core';
+import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { Diagram } from "../services/diagram";
 
 @Component({
+  standalone: false,
   selector: 'app-diagram-viewer',
   templateUrl: './diagram-viewer.component.html',
   styleUrls: ['./diagram-viewer.component.css']
@@ -12,13 +14,14 @@ export class DiagramViewerComponent implements OnInit, OnChanges {
   public index: number;
   private time:Date = new Date();
 
-  constructor() { }
+  constructor(private sanitizer: DomSanitizer) { }
 
   ngOnInit() {
   }
 
-  makeUnique(url:string):string {
-    return url+"&unique=" + this.time;
+  makeUnique(url:string):SafeResourceUrl {
+    const uniqueUrl = url+"&unique=" + this.time.getTime();
+    return this.sanitizer.bypassSecurityTrustResourceUrl(uniqueUrl);
   }
 
   ngOnChanges(changes: SimpleChanges) {

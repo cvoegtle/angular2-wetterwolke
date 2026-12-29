@@ -25,12 +25,12 @@
       "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=1&oid=1457711726&format=image"
     },
     {
-      "description": "Winter 2025/26",
-      "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=1&oid=9566125&format=image"
+      "description": "Winter 2026/27",
+      "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=1&oid=1263621912&format=image"
     },
     {
-      "description": "Winter 2024/25",
-      "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=1&oid=1688397000&format=image"
+      "description": "Winter 2025/26",
+      "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=1&oid=9566125&format=image"
     },
     {
       "description": "Winter 2023/24",
@@ -276,6 +276,10 @@
           "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=1&oid=1963429675&format=image"
         },
         {
+          "description": "Tageshöchsttemperaturen",
+          "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=1&oid=443191652&format=image"
+        },
+        {
           "description": "Vor einem Jahr",
           "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=2&oid=1557105940&format=image"
         }
@@ -303,6 +307,31 @@
         {
           "description": "Vergleich mit Zähringen",
           "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=2&oid=1683337276&format=image"
+        }
+      ]
+    },
+    {
+      "location": "ostsee",
+      "city": "Großenbrode",
+      "cityShortcut": "GB",
+      "weatherForecast": "https://wetterstationen.meteomedia.de/?station=090580&wahl=vorhersage",
+      "windRelevant": true,
+      "diagrams": [
+        {
+          "description": "7 Tage",
+          "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=2&oid=261843084&format=image"
+        },
+        {
+          "description": "Regen",
+          "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=2&oid=13034604&format=image"
+        },
+        {
+          "description": "Wind",
+          "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=2&oid=1669173523&format=image"
+        },
+        {
+          "description": "Sonneneinstrahlung",
+          "url": "https://wetterimages.appspot.com/weatherstation/image?sheet=2&oid=888246956&format=image"
         }
       ]
     },

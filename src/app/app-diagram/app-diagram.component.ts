@@ -5,6 +5,7 @@ import { ActivatedRoute } from "@angular/router";
 import { Configuration } from "../services/configuration";
 
 @Component({
+  standalone: false,
   selector: 'app-app-diagram',
   templateUrl: './app-diagram.component.html',
   styleUrls: ['./app-diagram.component.css']

@@ -4,6 +4,7 @@ import { Router } from "@angular/router";
 import { LocalStorageService } from "../services/localstorage.service";
 
 @Component({
+  standalone: false,
   selector: 'app-weather-data-view',
   templateUrl: 'weather-data-view.component.html',
   styleUrls: ['weather-data-view.component.css']
