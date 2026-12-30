@@ -14,10 +14,19 @@ export class DiagramViewerComponent implements OnInit, OnChanges {
   @Input() image: number;
   public index: number;
   private urlCache: Map<string, SafeResourceUrl> = new Map();
+  private loadedUrls: Set<string> = new Set();
 
   constructor(private sanitizer: DomSanitizer) { }
 
   ngOnInit() {
+  }
+
+  isLoaded(url: string): boolean {
+    return this.loadedUrls.has(url);
+  }
+
+  onIframeLoad(url: string) {
+    this.loadedUrls.add(url);
   }
 
   sanitizeUrl(url: string): SafeResourceUrl {

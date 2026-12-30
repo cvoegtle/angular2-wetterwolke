@@ -4,10 +4,17 @@
       @for (diagram of diagrams; track diagram) {
         <mat-tab label="{{diagram.description}}">
           <div class="diagram_image">
+            @if (!isLoaded(diagram.url)) {
+              <div class="diagram_loading">
+                <mat-spinner diameter="50"></mat-spinner>
+              </div>
+            }
             <iframe class="diagram_frame"
+              [class.loading]="!isLoaded(diagram.url)"
               [src]="sanitizeUrl(diagram.url)"
               [width]="diagram.width || 600"
               [height]="diagram.height || 371"
+              (load)="onIframeLoad(diagram.url)"
             title="{{diagram.description}}"></iframe>
           </div>
         </mat-tab>
