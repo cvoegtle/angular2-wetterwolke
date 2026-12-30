@@ -28,7 +28,7 @@
               "src/favicon.ico",
               "src/configuration.json",
               "src/configuration2.json",
-              "src/manifest.webapp",
+              "src/manifest.webmanifest",
               "src/.htaccess",
               "src/images",
               "src/fonts.css"
@@ -52,7 +52,8 @@
                   "replace": "src/environments/environment.ts",
                   "with": "src/environments/environment.prod.ts"
                 }
-              ]
+              ],
+              "serviceWorker": "ngsw-config.json"
             },
             "development": {
               "optimization": false,
