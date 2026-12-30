@@ -16,6 +16,16 @@
     flex: 1 1 auto;
 }
 
+.app-toolbar-title {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.app-toolbar-title:hover {
+    text-decoration: underline;
+}
+
 .app-toolbar-menu {
     padding: 0 14px 0 14px;
     color: white;
