@@ -12,12 +12,18 @@
     }
 }
 
+/* Die Primärfarbe der Toolbar folgt jetzt dem System-Farbschema. */
+.mat-toolbar.mat-primary {
+    background-color: var(--mat-sys-primary);
+    color: var(--mat-sys-on-primary);
+}
+
 .app-toolbar-filler {
     flex: 1 1 auto;
 }
 
 .app-toolbar-title {
-    color: white;
+    color: var(--mat-sys-on-primary);
     text-decoration: none;
     cursor: pointer;
 }
@@ -28,7 +34,7 @@
 
 .app-toolbar-menu {
     padding: 0 14px 0 14px;
-    color: white;
+    color: var(--mat-sys-on-primary);
 }
 
 .app-sidenav {
@@ -65,18 +71,18 @@ mat-list a {
     display: flex;
     align-items: center;
     border-radius: 4px;
-    color: buttontext;
+    color: var(--mat-sys-on-surface);
 }
 
 mat-list a:visited, a:link {
-    color: buttontext;
+    color: var(--mat-sys-on-surface);
 }
 
 mat-list a:hover {
-    color: buttontext;
-    background-color: #eee;
+    color: var(--mat-sys-on-surface);
+    background-color: color-mix(in srgb, var(--mat-sys-on-surface) 8%, transparent);
 }
 
 mat-list a.active {
-    color: buttontext;
+    color: var(--mat-sys-on-surface);
 }

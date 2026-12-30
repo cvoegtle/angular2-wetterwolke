@@ -1,5 +1,5 @@
 .about-list {
-    border: 1px solid rgba(0, 0, 0, 0.12);
+    border: 1px solid var(--mat-sys-outline-variant);
     border-radius: 4px;
     margin: 10px;
 }
@@ -9,7 +9,7 @@
 }
 
 .about-item + .about-item {
-    border-top: 1px solid rgba(0, 0, 0, 0.12);
+    border-top: 1px solid var(--mat-sys-outline-variant);
 }
 
 .about-item h3 {
