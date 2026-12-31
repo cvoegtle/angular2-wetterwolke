@@ -18,6 +18,8 @@ export interface WeatherData {
   wind?: number;
   watt?: number;
   forecast?: string;
+  latitude?: number;
+  longitude?: number;
 
   locationObj?: Location;
 }

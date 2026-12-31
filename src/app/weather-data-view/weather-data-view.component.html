@@ -1,7 +1,7 @@
 <div class="weather-data-view">
   <mat-card >
     <div [attr.class]="isLate() ?'title late':'title'">
-      <span class="title-text">{{weatherData.location}} - {{weatherData.localtime}}</span>
+      <span class="title-text">{{weatherData.location}}@if (distance != null) { · {{distance}} } - {{weatherData.localtime}}</span>
 
       <button class="icon-button" (click)="toggle()" [attr.title]="expanded?'weniger anzeigen':'mehr anzeigen'">
         @if (!expanded) {

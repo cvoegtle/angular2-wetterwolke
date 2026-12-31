@@ -22,6 +22,7 @@ import { NumberFormatPipe } from './number-format.pipe';
 import { BrowserAnimationsModule } from "@angular/platform-browser/animations";
 import { LocalStorageService } from "./services/localstorage.service";
 import { ThemeService } from "./services/theme.service";
+import { GeoDistanceService } from "./services/geo-distance.service";
 import { MatCardModule } from "@angular/material/card";
 import { MatButtonToggleModule } from "@angular/material/button-toggle";
 import { MatCheckboxModule } from "@angular/material/checkbox";
@@ -77,7 +78,8 @@ import { ServiceWorkerModule } from '@angular/service-worker';
     WeatherDataService,
     ConfigurationService,
     LocalStorageService,
-    ThemeService
+    ThemeService,
+    GeoDistanceService
   ],
 
   bootstrap: [AppComponent]
