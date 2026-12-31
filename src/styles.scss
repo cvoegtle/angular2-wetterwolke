@@ -1,4 +1,5 @@
 @use '@angular/material' as mat;
+@import 'leaflet/dist/leaflet.css';
 
 // Farbschema richtet sich nach dem System (hell/dunkel).
 // Die CSS-Funktion light-dark() wird von mat.theme() automatisch erzeugt,
@@ -27,4 +28,16 @@ body {
 .app-content {
   padding: 10px;
   min-height: 230px;
+}
+
+/* Inhalt der Wetterstation-Popups auf der Kartenansicht.
+   Leaflet erzeugt diese Elemente außerhalb des Angular-Templates,
+   deshalb müssen ihre Stile hier global stehen. */
+.map-popup-title {
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.map-popup-late {
+  color: var(--mat-sys-error);
 }

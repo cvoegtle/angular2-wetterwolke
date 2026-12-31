@@ -18,6 +18,7 @@ import { WeatherStatLineComponent } from './weather-stats/weather-stat-line.comp
 import { DiagramViewerComponent } from './diagram-viewer/diagram-viewer.component';
 import { AppDiagramComponent } from './app-diagram/app-diagram.component';
 import { AboutComponent } from './about/about.component';
+import { MapComponent } from './map/map.component';
 import { NumberFormatPipe } from './number-format.pipe';
 import { BrowserAnimationsModule } from "@angular/platform-browser/animations";
 import { LocalStorageService } from "./services/localstorage.service";
@@ -72,6 +73,7 @@ import { ServiceWorkerModule } from '@angular/service-worker';
     DiagramViewerComponent,
     AppDiagramComponent,
     AboutComponent,
+    MapComponent,
     NumberFormatPipe,
   ],
   providers: [

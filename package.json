@@ -1,6 +1,6 @@
 {
   "name": "angular2-wetterwolke",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "license": "MIT",
   "scripts": {
     "ng": "ng",
@@ -22,6 +22,7 @@
     "@angular/router": "^22.3.4",
     "@angular/service-worker": "^22.3.4",
     "core-js": "^3.24.1",
+    "leaflet": "^1.9.4",
     "rxjs": "~7.8.0",
     "tslib": "^2.4.0",
     "zone.js": "0.16.4"
@@ -30,6 +31,7 @@
     "@angular-devkit/build-angular": "^22.3.2",
     "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^22.3.4",
+    "@types/leaflet": "^1.9.23",
     "@types/node": "^22.0.0",
     "typescript": "~6.0.3"
   }

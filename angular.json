@@ -36,6 +36,9 @@
             "styles": [
               "src/fonts.css",
               "src/styles.scss"
+            ],
+            "allowedCommonJsDependencies": [
+              "leaflet"
             ]
           },
           "configurations": {
