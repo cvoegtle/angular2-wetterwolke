@@ -8,6 +8,14 @@
     </mat-list>
   </mat-card>
   <mat-card class="app-card">
+    <mat-card-title>Erscheinungsbild</mat-card-title>
+    <mat-button-toggle-group [value]="theme" (change)="onThemeChanged($event.value)" aria-label="Farbschema">
+      <mat-button-toggle value="system">System</mat-button-toggle>
+      <mat-button-toggle value="light">Hell</mat-button-toggle>
+      <mat-button-toggle value="dark">Dunkel</mat-button-toggle>
+    </mat-button-toggle-group>
+  </mat-card>
+  <mat-card class="app-card">
     <mat-card-title>Code-Wort</mat-card-title>
     <mat-form-field>
       <input matInput #secret placeholder="Geheimnis" [(ngModel)]="codeword" (change)="onCodewordChanged($event)"/>

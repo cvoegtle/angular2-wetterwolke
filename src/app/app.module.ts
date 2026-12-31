@@ -21,7 +21,9 @@ import { AboutComponent } from './about/about.component';
 import { NumberFormatPipe } from './number-format.pipe';
 import { BrowserAnimationsModule } from "@angular/platform-browser/animations";
 import { LocalStorageService } from "./services/localstorage.service";
+import { ThemeService } from "./services/theme.service";
 import { MatCardModule } from "@angular/material/card";
+import { MatButtonToggleModule } from "@angular/material/button-toggle";
 import { MatCheckboxModule } from "@angular/material/checkbox";
 import { MatLineModule } from "@angular/material/core";
 import { MatIconModule } from "@angular/material/icon";
@@ -40,6 +42,7 @@ import { ServiceWorkerModule } from '@angular/service-worker';
     HttpClientModule,
     BrowserAnimationsModule,
     MatCardModule,
+    MatButtonToggleModule,
     MatIconModule,
     MatListModule,
     MatTabsModule,
@@ -73,7 +76,8 @@ import { ServiceWorkerModule } from '@angular/service-worker';
   providers: [
     WeatherDataService,
     ConfigurationService,
-    LocalStorageService
+    LocalStorageService,
+    ThemeService
   ],
 
   bootstrap: [AppComponent]

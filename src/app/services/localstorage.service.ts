@@ -4,6 +4,7 @@ import { Injectable } from "@angular/core";
 export class LocalStorageService {
   private activeLocations: string = "activeLocations";
   private codeword: string = "codeword";
+  private themePreference: string = "themePreference";
 
   constructor() {
   }
@@ -26,6 +27,19 @@ export class LocalStorageService {
 
   public setCodeword(newWord: string) {
     localStorage.setItem(this.codeword, newWord);
+  }
+
+  /**
+   * Gibt die vom Benutzer gewählte Theme-Präferenz zurück:
+   * "system" (Standard), "light" oder "dark".
+   */
+  public getThemePreference(): string {
+    let preference = localStorage.getItem(this.themePreference);
+    return preference == "light" || preference == "dark" ? preference : "system";
+  }
+
+  public setThemePreference(preference: string): void {
+    localStorage.setItem(this.themePreference, preference);
   }
 
   public getExpanded(location: string): boolean {

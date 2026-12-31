@@ -10,11 +10,20 @@
   <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon-180x180.png">
 
   <title>Wetter Wolke</title>
-  <!-- <base href="/~christian/ww/app/"> -->
-  <base href="/~christian/ww/app/">
-  <!-- <base href="/"> -->
+  <!-- Der base href wird beim Build pro Konfiguration aus angular.json
+       eingesetzt (production: /~christian/ww/app/, development: /). -->
 
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+
+  <script>
+    // Theme-Präferenz vor dem App-Start anwenden, damit nicht kurz
+    // die falschen Farben aufleuchten (kein Farb-Flash).
+    (function () {
+      var pref = localStorage.getItem('themePreference') || 'system';
+      document.documentElement.style.colorScheme =
+        pref === 'light' ? 'light' : pref === 'dark' ? 'dark' : 'light dark';
+    })();
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">

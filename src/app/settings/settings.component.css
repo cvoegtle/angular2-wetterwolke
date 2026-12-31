@@ -1,4 +1,15 @@
+.app-content {
+    max-width: 600px;
+}
+
 .app-card {
     margin-top: 10px;
+}
+
+/* Die Karte ist ein Spalten-Flex-Container (align-items: stretch), der das
+   inline-flex-Element sonst auf volle Kartenbreite stretcht. align-self:
+   flex-start lässt die Gruppe auf die Breite ihrer Beschriftungen schrumpfen. */
+mat-button-toggle-group {
+    align-self: flex-start;
 }
 

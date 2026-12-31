@@ -40,6 +40,7 @@
           },
           "configurations": {
             "production": {
+              "baseHref": "/~christian/ww/app/",
               "budgets": [
                 {
                   "type": "anyComponentStyle",
@@ -56,6 +57,7 @@
               "serviceWorker": "ngsw-config.json"
             },
             "development": {
+              "baseHref": "/",
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
