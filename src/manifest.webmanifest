@@ -1,6 +1,19 @@
 {
   "name": "Wetter Wolke",
-  "short_name": "Wetter Wolke",
+  "short_name": "WW",
+  "description": "Aktuelle Wetterdaten privater Wetterstationen: Temperatur, Luftfeuchtigkeit, Luftdruck, Wind, Regen und mehr.",
+  "lang": "de",
+  "categories": ["weather"],
+  "start_url": "/~christian/ww/app/",
+  "scope": "/~christian/ww/app/",
+  "display": "standalone",
+  "theme_color": "#9c392a",
+  "background_color": "#9c392a",
+  "shortcuts": [
+    { "name": "Karte", "url": "/~christian/ww/app/map" },
+    { "name": "Diagramme", "url": "/~christian/ww/app/diagrams" },
+    { "name": "Einstellungen", "url": "/~christian/ww/app/settings" }
+  ],
   "icons": [{
         "src": "images/icon-128x128.png",
         "sizes": "128x128",
@@ -13,7 +26,5 @@
         "src": "images/chrome-touch-icon-192x192.png",
         "sizes": "192x192",
         "type": "image/png"
-      }],
-  "start_url": "/~christian/ww/app",
-  "display": "standalone"
+      }]
 }

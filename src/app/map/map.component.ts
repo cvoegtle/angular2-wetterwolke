@@ -132,8 +132,8 @@ export class MapComponent implements AfterViewInit, OnDestroy {
     return L.divIcon({
       className: 'station-marker',
       html: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="30" height="30">'
-          + '<path fill="var(--mat-sys-primary)" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>'
-          + '<circle cx="12" cy="9" r="2.5" fill="var(--mat-sys-on-primary)"/></svg>',
+          + '<path fill="#e53935" stroke="#b71c1c" stroke-width="0.5" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>'
+          + '<circle cx="12" cy="9" r="2.5" fill="#ffffff"/></svg>',
       iconSize: [30, 30],
       iconAnchor: [15, 28],
       popupAnchor: [0, -26]
