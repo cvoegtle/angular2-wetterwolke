@@ -1,9 +1,10 @@
 import { Component, OnInit, EventEmitter, Output, ChangeDetectionStrategy } from '@angular/core';
 import { WeatherDataService } from "../services/weather-data.service";
 import { WeatherData } from "../services/weather-data";
-import { Observable, interval } from "rxjs";
+import { Observable, interval, forkJoin } from "rxjs";
 import { ConfigurationService } from "../services/configuration.service";
 import { Location } from "../services/location";
+import { GeoDistanceService } from "../services/geo-distance.service";
 
 @Component({
   standalone: false,
@@ -20,7 +21,8 @@ export class WeatherComponent implements OnInit {
   @Output() updateEvent = new EventEmitter();
 
   constructor(private weatherService: WeatherDataService,
-     private configurationService: ConfigurationService) {}
+     private configurationService: ConfigurationService,
+     private geoDistanceService: GeoDistanceService) {}
 
   ngOnInit() {
     this.fetchLocations();
@@ -46,7 +48,25 @@ export class WeatherComponent implements OnInit {
       this.addLocation(weatherData);
     }
 
-    this.updateEvent.emit(new Date())
+    this.sortByDistance();
+  }
+
+  /**
+   * Sortiert die Stationen nach ihrer Entfernung zum aktuellen Standort,
+   * die nächstliegende zuerst. Sobald die Entfernung nicht bestimmt werden
+   * konnte (z. B. fehlende Geolocation-Erlaubnis), bleibt die Reihenfolge
+   * unverändert.
+   */
+  private sortByDistance(): void {
+    forkJoin(this.weatherDataList.map(weatherData =>
+          this.geoDistanceService.distanceKm(weatherData.latitude, weatherData.longitude)))
+        .subscribe(distances => {
+          this.weatherDataList = this.weatherDataList
+              .map((weatherData, index) => ({ weatherData, distance: distances[index] }))
+              .sort((a, b) => (a.distance ?? Number.MAX_VALUE) - (b.distance ?? Number.MAX_VALUE))
+              .map(entry => entry.weatherData);
+          this.updateEvent.emit(new Date());
+        });
   }
 
   private addLocation(weatherData:WeatherData) {

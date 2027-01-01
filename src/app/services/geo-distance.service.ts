@@ -21,11 +21,21 @@ export class GeoDistanceService {
    * nicht verfügbar sind.
    */
   public distanceTo(latitude?: number, longitude?: number): Observable<string | null> {
+    return this.distanceKm(latitude, longitude).pipe(
+      map(km => km == null ? null : this.formatDistance(km)));
+  }
+
+  /**
+   * Liefert die Entfernung zur Station in Kilometern (roh, zur Sortierung),
+   * oder null, wenn unser Standort oder die Stationskoordinaten
+   * nicht verfügbar sind.
+   */
+  public distanceKm(latitude?: number, longitude?: number): Observable<number | null> {
     if (latitude == null || longitude == null) {
       return of(null);
     }
     return from(this.userPosition).pipe(
-      map(position => position == null ? null : this.formatDistance(this.haversineKm(position, latitude, longitude))));
+      map(position => position == null ? null : this.haversineKm(position, latitude, longitude)));
   }
 
   private requestPosition(): Promise<GeolocationCoordinates | null> {
