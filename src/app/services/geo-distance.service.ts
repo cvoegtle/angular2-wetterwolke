@@ -9,10 +9,18 @@ import { map } from "rxjs/operators";
  */
 @Injectable()
 export class GeoDistanceService {
-  private userPosition: Promise<GeolocationCoordinates | null>;
+  private positionPromise: Promise<GeolocationCoordinates | null>;
 
   constructor() {
-    this.userPosition = this.requestPosition();
+    this.positionPromise = this.requestPosition();
+  }
+
+  /**
+   * Liefert die aktuelle Position des Benutzers (Browser-Geolocation),
+   * oder null, wenn sie nicht verfügbar ist.
+   */
+  public userPosition(): Observable<GeolocationCoordinates | null> {
+    return from(this.positionPromise);
   }
 
   /**
@@ -34,7 +42,7 @@ export class GeoDistanceService {
     if (latitude == null || longitude == null) {
       return of(null);
     }
-    return from(this.userPosition).pipe(
+    return from(this.positionPromise).pipe(
       map(position => position == null ? null : this.haversineKm(position, latitude, longitude)));
   }
 

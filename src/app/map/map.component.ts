@@ -4,6 +4,7 @@ import { WeatherDataService } from '../services/weather-data.service';
 import { ConfigurationService } from '../services/configuration.service';
 import { WeatherData } from '../services/weather-data';
 import { Location } from '../services/location';
+import { GeoDistanceService } from '../services/geo-distance.service';
 
 /**
  * Zeigt alle aktiven Wetterstationen auf einer OpenStreetMap-Karte.
@@ -26,11 +27,13 @@ export class MapComponent implements AfterViewInit, OnDestroy {
   private weatherDataList: WeatherData[];
   private map: L.Map;
   private markerLayer: L.LayerGroup;
+  private userLayer: L.LayerGroup;
   private fitted: boolean = false;
   private refreshInterval: number;
 
   constructor(private weatherService: WeatherDataService,
-              private configurationService: ConfigurationService) {
+              private configurationService: ConfigurationService,
+              private geoDistanceService: GeoDistanceService) {
   }
 
   ngAfterViewInit() {
@@ -40,7 +43,11 @@ export class MapComponent implements AfterViewInit, OnDestroy {
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende'
     }).addTo(this.map);
     this.markerLayer = L.layerGroup().addTo(this.map);
+    // Eigene Ebene, damit der Benutzer-Marker bei Daten-Refreshes
+    // nicht mit den Stations-Markern geleert wird.
+    this.userLayer = L.layerGroup().addTo(this.map);
 
+    this.showUserPosition();
     this.fetchLocations();
     this.refreshInterval = setInterval(() => this.fetchWeatherData(), 180000);
   }
@@ -137,6 +144,30 @@ export class MapComponent implements AfterViewInit, OnDestroy {
       iconSize: [30, 30],
       iconAnchor: [15, 28],
       popupAnchor: [0, -26]
+    });
+  }
+
+  /**
+   * Zeigt den Standort des Benutzers als blauen Punkt an, sofern die
+   * Browser-Geolocation eine Position liefert.
+   */
+  private showUserPosition() {
+    this.geoDistanceService.userPosition().subscribe(coords => {
+      if (!coords || !this.map) {
+        return;
+      }
+      L.marker([coords.latitude, coords.longitude], { icon: this.userIcon() })
+          .addTo(this.userLayer);
+    });
+  }
+
+  private userIcon(): L.DivIcon {
+    return L.divIcon({
+      className: 'user-marker',
+      html: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22">'
+          + '<circle cx="12" cy="12" r="6.5" fill="#1a73e8" stroke="#ffffff" stroke-width="3"/></svg>',
+      iconSize: [22, 22],
+      iconAnchor: [11, 11],
     });
   }
 
